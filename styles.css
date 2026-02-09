@@ -1,0 +1,9 @@
+/* Negative tweet styling */
+.negative-tweet {
+  opacity: 0.2;
+  transition: opacity 0.3s ease;
+}
+
+.negative-tweet:hover {
+  opacity: 1;
+}

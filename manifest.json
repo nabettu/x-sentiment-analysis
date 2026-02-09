@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "X Sentiment Analysis",
+  "version": "1.0",
+  "description": "Analyze sentiment of X posts using Chrome Prompt API.",
+  "content_scripts": [
+    {
+      "matches": ["https://x.com/*", "https://twitter.com/*"],
+      "js": ["content.js"],
+      "css": ["styles.css"]
+    }
+  ]
+}
